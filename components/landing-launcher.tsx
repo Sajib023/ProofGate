@@ -158,7 +158,13 @@ export function LandingLauncher({
               <Zap className="h-3 w-3" />
               $0.00 Equal Access AI
             </span>
-            <span className="rounded border border-[#27272A] bg-[#111114] px-2.5 py-1 text-zinc-400">
+            <span
+              className={`rounded border px-2.5 py-1 ${
+                storageMode === "supabase"
+                  ? "border-[#10B981]/35 bg-[#10B981]/10 text-[#10B981]"
+                  : "border-[#27272A] bg-[#111114] text-zinc-400"
+              }`}
+            >
               DB: {storageMode === "supabase" ? "Supabase pgvector+FTS" : "Local FTS+Trigram"}
             </span>
             <span
