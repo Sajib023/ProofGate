@@ -41,5 +41,6 @@ yarn-error.log*
 *.tsbuildinfo
 next-env.d.ts
 
-# ProofGate local fallback datastore
+# ProofGate local fallback datastore & rendered demo videos
 .proofgate-local-db.json
+/demo/
